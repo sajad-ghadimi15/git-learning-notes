@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/badge/Status-In%20Progress-333333?style=for-the-badge" alt="In progress" />
 </p>
 
+![Stars](https://img.shields.io/github/stars/sajad-ghadimi15/git-learning-notes?style=for-the-badge&color=8B0000&labelColor=000000)
+![Forks](https://img.shields.io/github/forks/sajad-ghadimi15/git-learning-notes?style=for-the-badge&color=8B0000&labelColor=000000)
+![Last Commit](https://img.shields.io/github/last-commit/sajad-ghadimi15/git-learning-notes?style=for-the-badge&color=8B0000&labelColor=000000)
+![Open Issues](https://img.shields.io/github/issues/sajad-ghadimi15/git-learning-notes?style=for-the-badge&color=8B0000&labelColor=000000)
+
 </div>
 
 ---
@@ -30,6 +35,16 @@ As I follow Git tutorials, I write down useful explanations, commands, and examp
 - Useful Git commands and their explanations.
 - Examples that make concepts easier to review.
 - A growing reference I can return to while working on projects.
+
+## Live GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&repo=git-learning-notes&show_icons=true&hide_border=true&bg_color=000000&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF)
+
+</div>
+
+*Repository badges and stats are generated dynamically; their numbers do not need manual editing.*
 
 ## Learning approach
 

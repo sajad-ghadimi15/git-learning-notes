@@ -36,15 +36,15 @@ As I follow Git tutorials, I write down useful explanations, commands, and examp
 - Examples that make concepts easier to review.
 - A growing reference I can return to while working on projects.
 
-## Live GitHub Stats
+## Live Repository
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&repo=git-learning-notes&show_icons=true&hide_border=true&bg_color=000000&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF)
+![Repository Card](https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=git-learning-notes&hide_border=true&bg_color=000000&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF)
 
 </div>
 
-*Repository badges and stats are generated dynamically; their numbers do not need manual editing.*
+*The repository card and badges fetch current repository data automatically. The stats service may cache results briefly; no manual README edits are needed for changing numbers.*
 
 ## Learning approach
 

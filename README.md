@@ -21,10 +21,14 @@ These documents are learning notes, not official Git documentation. They may be 
 
 ## NOTEBOOK INDEX
 
+<!-- NOTEBOOK-INDEX:START -->
 | FILE | SUBJECT |
 |:--|:--|
 | [1-init.md](1-init.md) | معرفی Git، تنظیم نام و ایمیل و شروع یک مخزن با `git init` |
 | [2-three levels.md](2-three%20levels.md) | بررسی وضعیت فایل‌ها، staging و ثبت تغییرات با commit |
+| [3- log.md](3-%20log.md) | آشنایی با تاریخچه تغییرات و دستور `git log` |
+| [4-branch.md](4-branch.md) | آشنایی با branch و مدیریت شاخه‌ها |
+<!-- NOTEBOOK-INDEX:END -->
 
 ## HOW THESE NOTES ARE ORGANIZED
 

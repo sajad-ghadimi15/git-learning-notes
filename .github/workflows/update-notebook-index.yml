@@ -6,8 +6,6 @@ on:
       - main
     paths:
       - '**.md'
-    paths-ignore:
-      - 'README.md'
   workflow_dispatch:
 
 permissions:
@@ -15,6 +13,7 @@ permissions:
 
 jobs:
   update-index:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -59,10 +58,10 @@ jobs:
               link = quote(path.as_posix(), safe="/-._")
               rows.append(f"| [{path.name}]({link}) | {subject} |")
 
-          generated = "\\n".join(rows)
+          generated = "\n".join(rows)
           before, rest = text.split(start, 1)
           _, after = rest.split(end, 1)
-          readme.write_text(before + start + "\\n" + generated + "\\n" + end + after, encoding="utf-8")
+          readme.write_text(before + start + "\n" + generated + "\n" + end + after, encoding="utf-8")
           PY
 
       - name: Commit updated index

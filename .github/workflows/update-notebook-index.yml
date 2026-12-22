@@ -1,0 +1,78 @@
+name: Update notebook index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.md'
+    paths-ignore:
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate notebook index
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import quote
+          import re
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+
+          start = "<!-- NOTEBOOK-INDEX:START -->"
+          end = "<!-- NOTEBOOK-INDEX:END -->"
+          if start not in text or end not in text:
+              raise SystemExit("Notebook index markers were not found in README.md")
+
+          rows = [
+              "| FILE | SUBJECT |",
+              "|:--|:--|",
+          ]
+
+          notes = sorted(
+              path for path in Path(".").rglob("*.md")
+              if path.name.lower() != "readme.md"
+              and ".git" not in path.parts
+              and ".github" not in path.parts
+          )
+
+          for path in notes:
+              raw = path.read_text(encoding="utf-8", errors="replace")
+              first = next((line.strip() for line in raw.splitlines() if line.strip()), "Git learning note")
+              subject = re.sub(r"^#{1,6}\s*", "", first)
+              subject = subject.replace("|", "\\|").replace("`", "")
+              subject = re.sub(r"\s+", " ", subject)
+              if len(subject) > 110:
+                  subject = subject[:107].rstrip() + "..."
+              link = quote(path.as_posix(), safe="/-._")
+              rows.append(f"| [{path.name}]({link}) | {subject} |")
+
+          generated = "\\n".join(rows)
+          before, rest = text.split(start, 1)
+          _, after = rest.split(end, 1)
+          readme.write_text(before + start + "\\n" + generated + "\\n" + end + after, encoding="utf-8")
+          PY
+
+      - name: Commit updated index
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Notebook index is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update notebook index"
+          git push

@@ -24,10 +24,10 @@ These documents are learning notes, not official Git documentation. They may be 
 <!-- NOTEBOOK-INDEX:START -->
 | FILE | SUBJECT |
 |:--|:--|
-| [1-init.md](1-init.md) | معرفی Git، تنظیم نام و ایمیل و شروع یک مخزن با `git init` |
-| [2-three levels.md](2-three%20levels.md) | بررسی وضعیت فایل‌ها، staging و ثبت تغییرات با commit |
-| [3- log.md](3-%20log.md) | آشنایی با تاریخچه تغییرات و دستور `git log` |
-| [4-branch.md](4-branch.md) | آشنایی با branch و مدیریت شاخه‌ها |
+| [1-init.md](1-init.md) | برای اینکه دستورات گیت رو ببینید لازمه توی ترمینال بزنی git و تمام |
+| [2-three levels.md](2-three%20levels.md) | خوب گیت یه دستور داره به اسم status که وضعیت پروژه شما رو مشخص میکنه |
+| [3- log.md](3-%20log.md) | خوب در این بخش میخوام درمورد دستور گیت لاگ اشنا بشم |
+| [4-branch.md](4-branch.md) | خوب مبحث امروز در مورد branch هستش |
 <!-- NOTEBOOK-INDEX:END -->
 
 ## HOW THESE NOTES ARE ORGANIZED

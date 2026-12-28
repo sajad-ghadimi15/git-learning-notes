@@ -17,5 +17,6 @@ Short notes and explanations written in my own words. Most notes are in Persian 
 ---
 
 <div align="center">
-  <sub>Understand it. Write it down. Practice it.</sub>
+  <sub>Understand it. Write it down. Practice it.
+  (❁´◡`❁)</sub>
 </div>

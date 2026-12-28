@@ -17,7 +17,7 @@ Short notes and explanations written in my own words. Most notes are in Persian 
 ## Notebook Index
 
 <!-- NOTEBOOK-INDEX:START -->
-| File | Subject |
+| FILE | SUBJECT |
 |:--|:--|
 | [1-init.md](1-init.md) | برای اینکه دستورات گیت رو ببینید لازمه توی ترمینال بزنی git و تمام |
 | [2-three levels.md](2-three%20levels.md) | خوب گیت یه دستور داره به اسم status که وضعیت پروژه شما رو مشخص میکنه |
